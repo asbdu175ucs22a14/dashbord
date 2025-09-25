@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        color: black;
+      }
+      .sidebar {
+        line-height: 5;
+        padding-left: 10px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 80px;
+        height: 100%;
+        background: #131a2d;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .main {
+        margin-left: 100px;
+        padding: 20px;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+      }
+      .in {
+        display: flex;
+        background: wheat;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 20px;
+        display: inline-block;
+      }
+      .co {
+        display: flex;
+        background: wheat;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 20px;
+        display: inline-block;
+        position: relative;
+        left: 100px;
+      }
+      .me {
+        display: flex;
+        background: wheat;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 20px;
+        display: inline-block;
+        position: relative;
+        left: 200px;
+      }
+      .to {
+        display: flex;
+        background: wheat;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 20px;
+        display: inline-block;
+        position: relative;
+        left: 300px;
+      }
+      .go {
+        display: flex;
+        background: wheat;
+        border-radius: 15px;
+        padding: 20px;
+        margin-bottom: 20px;
+        display: inline-block;
+        position: relative;
+        left: 400px;
+      }
+      .in:hover {
+        transform: rotatex(360deg);
+        transition: 2s;
+      }
+      .co:hover {
+        transform: rotatex(360deg);
+        transition: 2s;
+      }
+      .me:hover {
+        transform: rotatex(360deg);
+        transition: 2s;
+      }
+      .to:hover {
+        transform: rotatex(360deg);
+        transition: 2s;
+      }
+      .go:hover {
+        transform: rotatex(360deg);
+        transition: 2s;
+      }
+      a {
+        text-decoration: none;
+        font-size: large;
+        color: aliceblue;
+      }
+      a:hover {
+        color: gold;
+        cursor: pointer;
+        text-decoration: underline;
+      }
+      .no {
+        background-color: red;
+        color: white;
+        font-size: xx-large;
+        position: relative;
+        bottom: 530px;
+        left: 80px;
+        display: inline-block;
+      }
+      .v {
+        padding: 30px;
+        background-color: #131a2d;
+        color: white;
+        margin-top: 0;
+      }
+      .p {
+        margin-left: 150px;
+        position: relative;
+        bottom: 100px;
+      }
+      footer {
+        background-color: #131a2d;
+        color: antiquewhite;
+        font-size: larger;
+        padding: 50px;
+        margin-bottom: 0;
+        margin-left: 90px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body style="background-color: aliceblue">
+    <h1 style="text-align: center" class="v"><i>DOSH-BORD </i></h1>
+    <div class="sidebar">
+      <a href="">OVERVIEW</a>
+      <a href="">INCOME</a>
+      <a href="">EXPENCE</a>
+      <a href="">BUDGETS</a>
+      <a href="">REPORTS</a>
+      <a href="">LONE</a>
+      <a href="">SETTING</a>
+    </div>
+    <div class="main">
+      <div class="header">
+        <h1><i> Personal Finance Tracker</i></h1>
+        <div style="background-color: greenyellow; display: inline-block">
+          Sunday, Feb 5, 2023
+        </div>
+      </div>
+      <div>
+        <div class="in">
+          <h3>Available Balance</h3>
+          <h2 style="color: green">$14,822</h2>
+        </div>
+        <div class="co">
+          <h3>Monthly INCOME</h3>
+          <h2 style="color: green">$278,378</h2>
+        </div>
+        <div class="me">
+          <h3>Monthly Expenses</h3>
+          <h2 style="color: green">$45,56</h2>
+        </div>
+        <div class="to">
+          <h3>Tax</h3>
+          <h2 style="color: green">$10,56</h2>
+        </div>
+        <div class="go">
+          <h3>GST</h3>
+          <h2 style="color: green">$156</h2>
+        </div>
+      </div>
+      <center>
+        <div class="t">
+          <img src="0_E5hLznvqwyRzXLiv.gif" alt="" />
+        </div>
+      </center>
+      <div class="no">FINANCE AGE</div>
+    </div>
+
+    <div class="n" style="margin: 150px">
+      <img src="REPORT@4x.png" alt="" width="1300px" />
+    </div>
+
+    <div class="p">
+      <h1>The whole picture in one place</h1>
+      <h2>
+        One report to give a clear view on your spending patterns. Understand
+        where your money comes and goes with easy-to-read graphs.
+      </h2>
+    </div>
+    <footer>
+      <p class="s">&copy;2025 life income</p>
+    </footer>
+  </body>
+</html>
